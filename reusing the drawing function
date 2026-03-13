@@ -1,0 +1,14 @@
+# reusing a set of functions acorss python programs
+# functions can be reused by organising them in a separate python file (.py)
+# see created 'figure_drawing_functions' python file in the 'figure_drawing_functions' folder
+# the 'figure_drawing_functions' file contains all reusable functions, like 'draw_triangle()'
+# to reuse, follow the example below
+
+from turtle import * # import turtle as usual
+from figure_drawing_functions import * # next, import 'figure_drawing_functions' file where reusable functions are stored
+
+draw_triangle() # calling the reusable function I wish to use
+
+# note that it's important for this to work, i need to save the program to same directory as the 'figure_drawing_functions' python file that contains the reusable functions.
+
+# /\ so save it within the 'figure_drawing_functions' folder within the initial python folder
